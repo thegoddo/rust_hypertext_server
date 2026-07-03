@@ -6,7 +6,7 @@ use std::{
     time::Duration,
 };
 
-use http_server::thread_pool::ThreadPool;
+use rust_hypertext_server::thread_pool::ThreadPool;
 
 fn main() -> Result<()> {
     let addr = "127.0.0.1:7878";
